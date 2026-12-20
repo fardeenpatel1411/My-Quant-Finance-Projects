@@ -108,7 +108,7 @@ jupyter notebook GBM_model.ipynb
 The final simulation: 100 scenarios, 10 years, 7% yearly growth, 15% volatility, starting price 100.
 
 <p align="center">
-  <img src="images/gbm_paths.png" alt="Simulated GBM price paths" width="80%">
+  <img src="gbm_paths.png" alt="Simulated GBM price paths" width="80%">
 </p>
 
 ## Good to know
