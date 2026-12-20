@@ -9,7 +9,7 @@
 A Python project that simulates **thousands of possible future stock prices** with a **Monte Carlo simulation** based on **Geometric Brownian Motion (GBM)**, the model behind the Black-Scholes option pricing formula.
 
 <p align="center">
-  <img src="images/paths_with_histogram.png" alt="Simulated price paths with a horizontal histogram of final prices" width="90%">
+  <img src="paths_with_histogram.png" alt="Simulated price paths with a horizontal histogram of final prices" width="90%">
 </p>
 
 ## What does this project do? (in simple words)
